@@ -53,6 +53,8 @@ class ModelType(Enum):
     GPT_4O = "gpt-4o"
     GPT_4O_MINI = "gpt-4o-mini"
 
+    MOONSHOT_V1_32K = "moonshot-v1-32k"
+
     STUB = "stub"
 
     @property

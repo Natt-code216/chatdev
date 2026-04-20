@@ -4,7 +4,12 @@
 .vscode
 
 # env
+.env
 .env/
 .venv/
 env/
 venv/
+
+# reproduction artifacts
+WareHouse/*/
+!WareHouse/README.md
